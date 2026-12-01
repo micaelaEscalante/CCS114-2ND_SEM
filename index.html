@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+</head>
+<body>
+   <nav>
+    <div class="nav-container">
+        <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+            <div class="link"><a href="index.html">Mica</a></div>
+        </div>
+        <div class="links">
+            <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="index.html">Home</a></div>
+            <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="about.html">About Me</a></div>
+            <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="contact.html">Contact</a></div>
+        </div>
+       
+    </div>
+   
+       </nav>
+    <section>
+         <div class="main-container">
+            <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+                <img src="ProfPic.png" alt="">
+            </div>
+            <div class="content">
+                <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="400">Micaela Escalante</h1>
+                <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="500"><span></span></div>
+                <h3 data-aos="flip-up" data-aos-duration="1000" data-aos-delay="600">I'm a computer science student aiming to be a software engineer in the future. I have taken an interest to programming and web developing ever since I was in juinor high school, now that I'm in college I will make my interest and this dream as a reality. My favorite quote below was said by Kyoko Kirigiri.</h3>
+                <p data-aos="flip-down" data-aos-duration="1000" data-aos-delay="700">"If you spend all your time trying to avoid danger, you will never move forward."</p>
+                </div>
+            </div>
+         </div>
+    </section>
+     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({offset:0});
+  </script>
+    <script>
+        function threelines(){
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(0px)"
+        }
+        function cancel(){
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(-500px)"
+        }
+    </script>
+</body>
+</html>
